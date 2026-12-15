@@ -21,7 +21,7 @@ DeclareAttribute("ProjectivesFPrimeList", IsProjectiveResolutionFpPathAlgebraMod
 ##  our Projective Presentation objects.
 ##
 DeclareRepresentation("IsProjectiveResolutionFpPathAlgebraModuleDefaultRep",
-  IsAttributeStoringRep and IsPositionalObjectRep
+  IsAttributeStoringRep
   and IsProjectiveResolutionFpPathAlgebraModule,[]);
 
 BindGlobal("ProjectiveResolutionFpPathAlgebraModuleFamily",
