@@ -21,7 +21,7 @@ DeclareAttribute("P1VertexList", IsProjectivePresentation);
 ##  our Projective Presentation objects.
 ##
 DeclareRepresentation("IsProjectivePresentationDefaultRep",
-  IsAttributeStoringRep and IsPositionalObjectRep
+  IsAttributeStoringRep
   and IsProjectivePresentation,[]);
 
 BindGlobal("ProjectivePresentationFamily",
