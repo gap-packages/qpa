@@ -594,49 +594,52 @@ InstallMethod( DecomposeModuleViaCharPoly,
    [ IsPathAlgebraMatModule ],
    function( M ) 
     
-       local K, homMM, dimM, t, V, num_vert, num_repeats, max_runs, p, h, 
-             matrices, charpolys, nonzero_vert, m, factorlist, numfactors, 
-             occurringprimes, multiplicities, maxmultiplicities, polys, 
-             mats, f, mat, i, homs;
+   local K, homMM, dimM, supportM, t, V, num_vert, num_repeats, max_runs, p, h, 
+         matrices, charpolys, m, factorlist, numfactors, 
+         occurringprimes, multiplicities, maxmultiplicities, polys, 
+         mats, f, mat, i, homs, modules, kernels;
     
+    dimM := DimensionVector( M );
+    if Sum( dimM ) = 0 then 
+        return [];
+    fi;
+    if Sum( dimM ) = 1 then 
+        return [ M ];
+    fi;
+    supportM := PositionsNonzero( dimM );
     K := LeftActingDomain( M );
     if not IsFinite( K ) then 
         Error( "The entered module is not over a finite field.\n" );
     fi;
-    dimM := DimensionVector( M );
     num_vert := Length( DimensionVector( M ) );
-    if Sum( dimM ) < num_vert + 1 then 
-      return DecomposeModule( M );
-    fi;
+    #if Sum( dimM ) < num_vert + 1 then 
+    #  return DecomposeModule( M );
+    #fi;
     
     homMM := HomOverAlgebra( M, M );    
     t := Length( homMM );
     V := FullRowSpace( K, t );
+    R := PolynomialRing( K, 1 );
     num_vert := Length( DimensionVector( M ) );
     num_repeats := 0;
-    max_runs := Int( 40 / Sum( dimM ) ) + 10;
+    max_runs := 10;
     repeat
       num_repeats := num_repeats + 1;
       p := Random( V );
       h := LinearCombination( homMM, p );
       matrices := MatricesOfPathAlgebraMatModuleHomomorphism( h );
       charpolys := [ ];
-      nonzero_vert := 0;
-      for m in matrices do
-        if not IsZero( m ) then 
-          nonzero_vert := nonzero_vert + 1;
-          Add(charpolys, CharacteristicPolynomial( m ) );
-        fi;
+      for i in supportM do
+          Add( charpolys, CharacteristicPolynomial( matrices[ i ] ) );
       od;
-      factorlist := List( charpolys, Factors );
+      factorlist := List( charpolys, g -> Factors( R, g ) );
       numfactors := List( factorlist, Length );
-      occurringprimes := Unique( Flat( factorlist ) );
+      occurringprimes := Set( Flat( factorlist ) );
       if Length( occurringprimes ) > 1 then 
         multiplicities := List( [ 1..Length( occurringprimes ) ], 
-                                j -> List( [1..nonzero_vert], i -> Length( Positions( factorlist[i], occurringprimes[ j ] ) ) ) );
+                                j -> List( [ 1..Length( supportM ) ], i -> Length( Positions( factorlist[i], occurringprimes[ j ] ) ) ) );
         maxmultiplicities := List( multiplicities, m -> Maximum( m ) );
-        polys := List( [ 1..Length( occurringprimes ) ], i -> occurringprimes[ i ]^maxmultiplicities[ i ] );
-        
+        polys := List( [ 1..Length( occurringprimes ) ], i -> occurringprimes[ i ]^maxmultiplicities[ i ] );  
         mats := [];
         for f in polys do
           mat := [ ];
@@ -653,8 +656,9 @@ InstallMethod( DecomposeModuleViaCharPoly,
         for m in mats do
           Add( homs, RightModuleHomOverAlgebra( M, M, m ) );
         od;
-
-        return Flat( List( List( homs, Kernel ), m -> DecomposeModuleViaCharPoly( m ) ) );
+        kernels := List( homs, Kernel );
+        
+        return Flat( List( kernels, m -> DecomposeModuleViaCharPoly( m ) ) );
       fi;
     until 
       num_repeats = max_runs;
