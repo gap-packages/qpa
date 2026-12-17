@@ -594,7 +594,7 @@ InstallMethod( DecomposeModuleViaCharPoly,
    [ IsPathAlgebraMatModule ],
    function( M ) 
     
-   local K, homMM, dimM, supportM, t, V, num_vert, num_repeats, max_runs, p, h, 
+   local K, homMM, dimM, supportM, t, V, R, num_vert, num_repeats, max_runs, p, h, 
          matrices, charpolys, m, factorlist, numfactors, 
          occurringprimes, multiplicities, maxmultiplicities, polys, 
          mats, f, mat, i, homs, modules, kernels;
