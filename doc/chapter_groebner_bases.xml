@@ -22,11 +22,11 @@ basis are computed by the <Package>GBNP</Package> package.
    -- a list of relations generating <Arg>I</Arg>.<Br />
    </Description>
    <Returns> an object <Arg>GB</Arg> in the <Ref Filt="IsGroebnerBasis"/> category with 
-   <Ref Prop="IsCompleteGroebnerBasis"/> property set on true.</Returns>
+   <Ref Prop="IsCompleteGroebnerBasis"/> property set to true.</Returns>
    <Description>
        Sets  also <Arg>GB</Arg> as a value of the attribute 
        <Ref Attr="GroebnerBasisOfIdeal"/> for <Arg>I</Arg>
-       (so one has an access to it by calling GroebnerBasisOfIdeal(<Arg>I</Arg>)).<Br />
+       (so one has access to it by calling GroebnerBasisOfIdeal(<Arg>I</Arg>)).<Br />
        
        There are absolutely no computations and no checks for correctness in this
        function.  Giving a set of relations that does not form a
@@ -82,7 +82,7 @@ basis are computed by the <Package>GBNP</Package> package.
      true when <Arg>object</Arg> is a Groebner basis and false otherwise.
    </Returns>
    <Description>The function only returns true for Groebner bases that
-   has been set as such using the <Code>GroebnerBasis</Code>
+   have been set as such using the <Code>GroebnerBasis</Code>
    function, as illustrated in the following example.
    </Description>
 </ManSection>
@@ -183,7 +183,7 @@ true ]]>
    <Description>
      Arguments: <Arg>GB</Arg> -- a Groebner basis. <Br />
    </Description>
-   <Returns>an enumerat that enumerates
+   <Returns>an enumerator that enumerates
     the relations making up the Groebner basis.
    </Returns>
    <Description>These relations should be enumerated in ascending
@@ -320,7 +320,7 @@ supported in the future.
 
 </Section>
 
-<Section><Heading>Constructing a Groebner Basis for inverse length ordeing</Heading>
+<Section><Heading>Constructing a Groebner Basis for inverse length ordering</Heading>
 
 <ManSection>
    <Oper Name="TipInvLenInvLex" Arg="e" Comm=""/>
@@ -412,7 +412,7 @@ supported in the future.
   <ManSection>
    <Oper Name="LeftmostOccurrenceInvLenInvLex" Arg="b, c" Comm=""/>
    <Description>
-     Arguments: <Arg>b</Arg>,  <Arg>c</Arg> -- two list of elements.<Br />
+     Arguments: <Arg>b</Arg>,  <Arg>c</Arg> -- two lists of elements.<Br />
    </Description>
    <Returns>the leftmost occurrence of the list <Arg>c</Arg> in the
    list <Arg>b</Arg> if it exists, otherwise it returns fail.

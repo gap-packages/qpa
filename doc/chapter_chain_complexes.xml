@@ -24,7 +24,7 @@ handle their infinite nature.  If a complex is not bounded, or not
 known to be bounded, how can we represent it in an immutable way?  Our
 solution is to use a category called <C>InfList</C> (for ``infinite
 list'') to store the differentials of the complex.  The properties of
-the <C>IsInfList</C> category is described in <Ref Sect="InfLists"/>.
+the <C>IsInfList</C> category are described in <Ref Sect="InfLists"/>.
 An <C>IsQPAComplex</C> object consists of one <C>IsInfList</C> for the
 differentials, and it also has an <C>IsCat</C> object as an attribute.
 The <C>IsCat</C> category is a representation of an abelian category,
@@ -93,12 +93,12 @@ such objects.
   indices, and the ``negative part'' covers the range
   <M>(-\infty,a-1]</M> of indices.  Note that none of the three parts
   are mandatory: The middle part may be an empty list, and the
-  positive part may be set to <C>fail</C> to achieve index range
+  positive part may be set to <C>fail</C> to achieve an index range
   ending at <M>b &lt; \infty</M>.  Similarly, if the index range has
   lower bound <M>a &lt; \infty</M>, put the negative part to be
   <C>fail</C>.
   <P />
-  Each of the two infinite parts are described in one of the following
+  Each of the two infinite parts is described in one of the following
   ways: (1) A finite list which is repeated indefinitely; (2) A
   function which takes an index in the list as argument and returns
   the corresponding list item; (3) A function which takes an item from
@@ -183,7 +183,7 @@ such objects.
     argument.  Here <C>initialValue</C> is the value at position
     <C>start</C>.  Similarly, <C>posFunction</C> returns the value at
     any position <M>i</M>, and it may or may not store the values
-    between the previous computed indices and the newly computed
+    between the previously computed indices and the newly computed
     index.  The default value of <C>storeValues</C> is <C>true</C> for
     <C>"next"</C> and <C>"pos"</C>, and <C>false</C> for
     <C>"repeat"</C>.  The type <C>"next/repeat"</C> works exactly like
@@ -371,7 +371,7 @@ see <Ref Subsect="Shiftsubsect" />.
     list, <A>positive</A> -- a half infinite list, <A>negative</A> --
     a half infinite list. <Br />
   </Description>
-  <Returns>An infinite list with <A>middle</A> as is middle part,
+  <Returns>An infinite list with <A>middle</A> as its middle part,
   <A>positive</A> as its positive part and <A>negative</A> as its
   negative part.</Returns>
   <Description>
@@ -548,7 +548,7 @@ true ]]>
   <Description>
     Arguments: <A>list</A> -- an infinite list. <Br />
   </Description>
-  <Returns>The negative part (as a halft infinite list) of <A>list</A>.
+  <Returns>The negative part (as a half infinite list) of <A>list</A>.
   </Returns>
   <Description>
   </Description>
@@ -659,7 +659,7 @@ true ]]>
     concatenation of the middle parts of all lists in <A>arg</A>, such
     that <C>MiddleEnd</C> of the new list is the same as <C>MiddleEnd(
     arg[1] )</C>.  The negative part of the new list is the negative
-    part of <C>arg[Length(arg)]</C>, although shiftet so that it
+    part of <C>arg[Length(arg)]</C>, although shifted so that it
     starts in the correct position.
   </Description>
 </ManSection>
@@ -730,7 +730,7 @@ over some quotient of a path algebra.
 <Filt Type="Category" Name="IsCat"/>
 <Description>
 The category for categories. A category is a record, storing a number
-of properties that is specified within each category. Two categories can
+of properties that are specified within each category. Two categories can
 be compared using <C>=</C>. Currently, the only implemented category
 is the one of right modules over a (quotient of a) path algebra.
 </Description>
@@ -1425,7 +1425,7 @@ gap> YonedaProduct(C2,C3);
   </Description>
   <Returns>A newly created complex.
   </Returns>
-  <Description>Brutally truncates in both ends. The integer arguments
+  <Description>Brutally truncates at both ends. The integer arguments
   must be ordered such that <Arg>i</Arg> &gt; <Arg>j</Arg>.
   </Description>
 </ManSection>

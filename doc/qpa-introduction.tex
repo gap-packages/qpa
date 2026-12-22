@@ -162,13 +162,13 @@ gap> LoadPackage("qpa");
 \end{verbatim}
 which loads QPA and you can start using QPA. 
 
-One can also clone QPA git repository from
+One can also clone the QPA git repository from
 \begin{center}\texttt{https://github.com/gap-system/qpa}\end{center}
 to follow QPA development. Follow the instructions on 
 \begin{center}
 \url{https://folk.ntnu.no/oyvinso/QPA/}
 \end{center}
-to install QPA by cloning the the git repository. 
+to install QPA by cloning the git repository. 
 
 \subsection{About this document}
 
@@ -377,7 +377,7 @@ QPA computes with quotients of path algebras using Gr\"obner basis for
 path algebras (see \cite{Green}).  Forming the quotient $A$ above, QPA
 computes a Gr\"obner basis for the ideal that we are factoring out,
 and residue classes of elements in the path algebra $kQ$ are
-represented by their normal forms with respect to the this Gr\"obner
+represented by their normal forms with respect to this Gr\"obner
 basis.  A Gr\"obner basis is given with respect to some ordering of
 basis elements, and QPA is always using length left lexicographic
 ordering of the paths in $Q$, where (i) all the vertices are smaller
@@ -426,12 +426,12 @@ true
 \begin{theoback}
 From Morita theory we have that
 any finite dimensional algebra over a field is Morita equivalent to
-basic finite dimensional algebra over the same field.  A finite
+a basic finite dimensional algebra over the same field.  A finite
 dimensional $k$-algebra $\L$ is \emph{basic} if $\L/\rad \L$ is a
 multiplicity free semisimple $\L$-module, where $\rad \L$ denotes the
 Jacobson radical of $\L$.  Moreover, any basic finite dimensional
 algebra over an algebraically closed field $k$ is isomorphic to
-quotient of a path algebra $kQ$ over the same field $k$ modulo an
+a quotient of a path algebra $kQ$ over the same field $k$ modulo an
 admissible ideal $I$ in $kQ$.  Or even better, any finite dimensional
 $k$-algebra $\L$ for a field $k$ with $\L/\rad\L\simeq k^n$ for some
 positive integer $n$ (then $\L$ is called \emph{$k$-elementary}) is
@@ -539,7 +539,7 @@ The right $\L$-module $M_{(V,f)}$ corresponding to a representation
 $(V,f)$ of $Q$ with relations $I$, is as a $k$-vector space given by 
 \[M_{(V,f)} = \oplus_{v\in Q_0} V(v).\]
 Therefore it is natural to think of an element in the representation
-$(V,f)$ as tuple of vectors in $V(v)$ for all $v$ in $Q_0$, and the
+$(V,f)$ as a tuple of vectors in $V(v)$ for all $v$ in $Q_0$, and the
 entries in the tuple are listed in the order the vertices were
 entered/numbered.  Reusing the above example, we see how a set of
 basis is given for a representation: 
@@ -1500,7 +1500,7 @@ gap> f := ProjectiveCover(S);
 <<[ 1, 4, 3 ]> ---> <[ 1, 0, 0 ]>>
 \end{verbatim}
 The injective envelope of a module is not directly available in QPA.
-One way of constructing an envelope of a module $M$, it to 
+One way of constructing an envelope of a module $M$, is to 
 \begin{enumerate}[\rm(1)]
 \item find the dual $D(M)$ of $M$,
 \item find the projective resolution of $D(M)$, 
@@ -1545,9 +1545,9 @@ module, the injective and the projective dimension of a module.
 The injective dimension of a module is the length of the shortest injective
 resolution
 \[0\to N\to I^0\xrightarrow{d^1} I^1\xrightarrow{d^2} I^2\to \cdots, \]
-where $N\to I^0$ is the injective enevelope of $N$, and $I^{n}$ is the
-injective envelope av $\textrm{Cokernel}(d^n)$, which we denote by
-$\Omega^{-n}_\Lambda(M)$.  The projective dimension of a module is the
+where $N\to I^0$ is the injective envelope of $N$, and $I^{n}$ is the
+injective envelope of $\textrm{Cokernel}(d^n)$, which we denote by
+$\Omega^{-n}_\Lambda(M)$.  The projective dimension of a module is the length of the
 shortest projective resolution
 \[
 \cdots \to P_2\xrightarrow{d_2} P_1\xrightarrow{d_1} P_o\to M\to 0,
@@ -1561,7 +1561,7 @@ there cannot be a function that finds these dimensions by just
 computing the resolutions.  So QPA has a function
 \code{ProjDimensionOfModules} taking two arguments, one module and one
 positive integer, where the function checks if the module has
-projective dimension less of equal to $n$.  Otherwise it returns
+projective dimension less than or equal to $n$.  Otherwise it returns
 false. At the same time this function sets an attribute,
 \code{ProjDimension}, of the module.  The function for injective
 dimension has the same behaviour. 
@@ -1583,9 +1583,8 @@ gap> InjDimensionOfModule(S,3);
 
 \subsection{Global dimension}
 The function \code{GlobalDimensionOfAlgebra} takes two arguments, an
-algebra $A$ and a positive integer $n$, and it checks if the global
-dimension of $A$ has global dimension less or equal to $n$, and
-returns \code{false} otherwise.  This functions sets the attribute
+algebra $A$ and a positive integer $n$, and it checks if $A$ has global dimension less or equal to $n$, and
+returns \code{false} otherwise.  This function sets the attribute
 \code{GlobalDimension} of the algebra, if the function successfully
 finds the global dimension. 
 
@@ -1593,7 +1592,7 @@ finds the global dimension.
   To our knowledge there is no known algorithm for deciding if a
   finite dimensional algebra has finite global dimension or not.
   However, in some cases it is clear, as for finite dimensional path
-  algebra (that is, from quivers without any oriented cycles).  We
+  algebras (that is, from quivers without any oriented cycles).  We
   know that the path algebra is hereditary, that is, it has global
   dimension $1$ (if the quiver has at least one arrow).  When creating
   a path algebra in QPA, this will automatically be set.
@@ -1628,7 +1627,7 @@ we can construct the pushout
 \[\xymatrix{A\ar[r]^f\ar[d]_g & B\ar[d]^{g'}\\ C\ar[r]^{f'} & E}\]
 or the pullback 
 \[\xymatrix{E\ar[r]^{f'}\ar[d]_{g'} & C\ar[d]^g\\ A\ar[r]^f & B.}\]
-In QPA this done as follows.
+In QPA this is done as follows.
 \begin{verbatim}
 gap> A := NakayamaAlgebra(Rationals, [3,2,1]);;                       
 gap> B := IndecProjectiveModules(A)[1];
@@ -1733,7 +1732,7 @@ M\ar[r]\ar@{=}[d] & 0\\
 \end{theoback}
 To get the short exact sequence corresponding to a homomorphism
 $f\colon \Omega^1_\Lambda(M)\to N$, we form the pushout of the
-homomorphism $f$ and the homomoprphism stored in \code{ext[1]}. 
+homomorphism $f$ and the homomorphism stored in \code{ext[1]}. 
 \begin{verbatim}
 gap> pushout := PushOut(ext[1], ext[2][1]);
 [ <<[ 0, 4, 3 ]> ---> <[ 1, 4, 3 ]>>,
@@ -1824,7 +1823,7 @@ impossible to compute, but they are indeed computable.  The algorithm
 in QPA is using the following facts:  In general, the abelian group
 $\Ext^1_\Lambda(C,D\Tr(C))$ for an indecomposable non-projective
 module $C$, is an $\End_\Lambda(C)^\op$-module with a simple socle.
-Any generator of this socle correspond to the almost split sequence
+Any generator of this socle corresponds to the almost split sequence
 ending in $C$.  The algorithm in QPA works as follows:  
 \begin{enumerate}[\rm(1)]
 \item Choose a non-zero element in $\Ext^1_\Lambda(C,D\Tr(C))$ (take a
@@ -1876,7 +1875,7 @@ The function \code{AlmostSplitSequence} computes the almost split
 sequence ending in an indecomposable non-projective module.  The 
 function assumes that the argument is an indecomposable module.  The
 function may return something when the argument is not indecomposable,
-but it need not to have anything to do with the direct sum of the almost split
+but it need not have anything to do with the direct sum of the almost split
 sequences for the indecomposable direct summands of the argument. 
 
 \begin{theoback}
@@ -2041,7 +2040,7 @@ S[6] \ar[ur]\ar@{..}[rr] && S[5] \ar[ur]\ar@{..}[rr] && S[4]
 \ar[ur]\ar@{..}[rr] && S[3] \ar[ur]\ar@{..}[rr] && S[2]
 \ar[ur]\ar@{..}[rr] && S[1] 
 }\]
-where a dotted line means that modules in this mesh forms an almost
+where a dotted line means that modules in this mesh form an almost
 split sequence. 
 
 \begin{theoback}

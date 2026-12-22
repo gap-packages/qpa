@@ -19,7 +19,7 @@ transformation from vector space <Math>V</Math> to <Math>W</Math>.
 Given the dimension vector of the module we want to construct, the
 information we need to provide is the non-zero linear
 transformations. The size of the matrices for the zero linear
-transformation are given when we know the dimension
+transformation is given when we know the dimension
 vector. Alternatively, if we enter all the transformations, we can
 create the vector spaces of the correct dimension, and check to make
 sure the dimensions all agree.  We can create a module in this way as
@@ -35,7 +35,7 @@ follows.<P/>
    <Description> 
     Arguments: <Arg>A</Arg> -- a (quotient of a) path algebra and <Arg>dim_vector</Arg> -- the dimension vector of the module, <Arg>gens</Arg> or <Arg>mats</Arg> -- a list of matrices. For further explanations, see below.
    <Br /></Description>
-   <Returns>a module over a path algebra or over a qoutient of a path
+   <Returns>a module over a path algebra or over a quotient of a path
    algebra.</Returns> 
    <Description>
       In the first function call, the second
@@ -45,7 +45,7 @@ follows.<P/>
       This function constructs a right module over a (quotient of a)
       path algebra <Arg>A</Arg> with dimension
       vector <Arg>dim_vector</Arg>, and where the generators/arrows
-      with a non-zero action is given in the list
+      with a non-zero action are given in the list
       <Arg>gens</Arg>. The format of the list <Arg>gens</Arg> is
       [["a",[matrix_a]],["b",[matrix_b]],...], where "a" and "b" are
       labels of arrows used when the underlying quiver was created and
@@ -86,7 +86,7 @@ follows.<P/>
       form <C>["a",[n,0]]</C> where n is the dimension of the vector
       space at the source vertex of the arrow.  Likewise for all
       outgoing arrows "b", associate them to a block of
-      form <C>["b",[0,n]]</C> where n is the dimension of the vector
+      the form <C>["b",[0,n]]</C> where n is the dimension of the vector
       space at the target vertex of the arrow.<P/>
 
       The third function call is the same as the second except that 
@@ -105,7 +105,7 @@ follows.<P/>
    <Description> 
     Arguments: <Arg>M</Arg> -- a right module over an algebra. 
    <Br /></Description>
-   <Returns>a module over a (qoutient of a) path algebra.</Returns> 
+   <Returns>a module over a (quotient of a) path algebra.</Returns> 
    <Description>
      This function constructs a right module over a (quotient of a)
      path algebra <M>A</M> from a RightAlgebraModule over the same
@@ -121,7 +121,7 @@ follows.<P/>
    <Description> 
     Arguments: <Arg>M, N</Arg> -- two path algebra matrix modules. 
    <Br /></Description>
-   <Returns>true if  <Arg>M</Arg> and <Arg>N</Arg> has the same dimension 
+   <Returns>true if  <Arg>M</Arg> and <Arg>N</Arg> have the same dimension 
    vectors and the same matrices defining the module structure.</Returns> 
   </ManSection> 
 
@@ -219,7 +219,7 @@ gap> RightAlgebraModuleToPathAlgebraMatModule(Amod);
     the element <Arg>m</Arg> multiplied with <Arg>p</Arg>.
    </Returns>
    <Description>
-    When you act on an module element <Math>m</Math> by an
+    When you act on a module element <Math>m</Math> by an
     arrow <Math>a</Math> from <Math>v</Math> to <Math>w</Math>, the
     component of <Math>m</Math> from <Math>V</Math> is acted on
     by <Math>L</Math> the transformation associated to <Math>a</Math>
@@ -305,7 +305,7 @@ gap> N := RightModuleOverPathAlgebra(A,mat);
    is, if <Math>M \simeq M_1^{n_1} \oplus \cdots \oplus
    M_t^{n_t},</Math> where <Math>M_i</Math> is indecomposable, then
    <Math>M_1\oplus \cdots \oplus M_t</Math> is returned. At
-   present, this function only work at best for finite dimensional
+   present, this function only works at best for finite dimensional
    (quotients of a) path algebra over a finite field. If <Arg>M</Arg> is
    zero, then <Arg>M</Arg> is returned.
    </Returns>
@@ -362,7 +362,7 @@ gap> N := RightModuleOverPathAlgebra(A,mat);
    <Oper Name="ComplexityOfModule" Arg="M, n" Comm="for a
    PathAlgebraMatModule and a positive integer"/>
    <Description> 
-   Arguments: <Arg>M</Arg> -- path algebdra module, <Arg>n</Arg> -- a positive integer.
+   Arguments: <Arg>M</Arg> -- path algebra module, <Arg>n</Arg> -- a positive integer.
    <Br /></Description>
    <Returns>an estimate of the complexity of the module <Arg>M</Arg>. 
    </Returns>
@@ -392,9 +392,9 @@ gap> N := RightModuleOverPathAlgebra(A,mat);
    Arguments: <Arg>M</Arg> -- a path algebra module.
    <Br /></Description>
    <Returns>a list of indecomposable modules whose direct sum is
-     isomorphic to the module <Arg>M</Arg> in first variant.  The
+     isomorphic to the module <Arg>M</Arg> in the first variant.  The
      second variant returns a list of inclusions into <Arg>M</Arg>
-     with the sum of the images is isomorphic to the module <Arg>M</Arg>. 
+     with the sum of the images isomorphic to the module <Arg>M</Arg>. 
    </Returns>
    <Description>Warning: the function is not properly tested and it at
      best only works properly over finite fields. 
@@ -415,12 +415,12 @@ gap> N := RightModuleOverPathAlgebra(A,mat);
    dimensional quotient of a path algebra over a finite field, this
    function tries to decompose the entered module  <Arg>M</Arg>  by
    choosing random elements in the endomorphism ring of  <Arg>M</Arg>
-   which are non-nilpotent and non-invertible.  Such elements splits
+   which are non-nilpotent and non-invertible.  Such elements split
    the module in two direct summands, and the procedure does this as
    long as it finds such elements.  The output is not guaranteed to be
    a list of indecomposable modules, but their direct sum is
    isomorphic to the entered module  <Arg>M</Arg>. This was
-   constructed as joint effort by the participants at the workshop "Persistence, 
+   constructed as a joint effort by the participants at the workshop "Persistence, 
    Representations, and Computation", February 26th - March 2nd, 2018".
    This is an experimental function, so use with caution.
    </Description>
@@ -475,7 +475,7 @@ gap> N := RightModuleOverPathAlgebra(A,mat);
    <Returns>a list of length two, where the first entry is a list of
      all indecomposable non-isomorphic direct summands of <Arg>M</Arg>
      and the second entry is the list of the multiplicities of these
-     direct summand in the module <Arg>M</Arg>. 
+     direct summands in the module <Arg>M</Arg>. 
    </Returns>
    <Description>Warning: the function is not properly tested and it at
      best only works properly over finite fields. 
@@ -535,7 +535,7 @@ gap> N := RightModuleOverPathAlgebra(A,mat);
    <Br /></Description>
    <Returns>
     the list of projections from the direct sum to the individual
-    modules used to construct direct sum, when a direct sum has been
+    modules used to construct the direct sum, when a direct sum has been
     constructed using <Ref Oper="DirectSumOfQPAModules"/>.
    </Returns>
 </ManSection>
@@ -564,7 +564,7 @@ gap> N := RightModuleOverPathAlgebra(A,mat);
    </Returns>
    <Description>The function checks if <Arg>list</Arg> is non-empty
    and if <Math><Arg>f</Arg>\colon M\to X</Math> and
-   <Math><Arg>g</Arg>\colon N\to X</Math> or all the homomorphism in
+   <Math><Arg>g</Arg>\colon N\to X</Math> or all the homomorphisms in
    <Arg>list</Arg> have the same range and if they all are
    inclusions. If the function is given two arguments <Arg>f</Arg> and
    <Arg>g</Arg>, then it returns <Math>[f',g',g'*f]</Math>, where
@@ -621,7 +621,7 @@ gap> inc := DirectSumInclusions(N2);
     Arguments: <Arg>M</Arg> -- a path algebra module (<C>PathAlgebraMatModule</C>).
    <Br /></Description>
    <Returns>true if <Arg>M</Arg> is an exceptional module, otherwise
-   false, if the field, over which the algebra <Arg>M</Arg> is defined over, is
+   false, if the field, over which the algebra <Arg>M</Arg> is defined, is
    finite.
    </Returns>
    <Description>
@@ -769,12 +769,12 @@ gap> inc := DirectSumInclusions(N2);
    <Description> 
    Arguments: <Arg>L</Arg> --  a list of path algebra modules.
    <Br /></Description>
-   <Returns> a basic version of the entered list modules <Arg>L</Arg>, that
+   <Returns> a basic version of the entered list of modules <Arg>L</Arg>, that
    is, if the direct sum <M>M</M> of all the modules in the list
    <Arg>L</Arg> is: <Math>M \simeq M_1^{n_1} \oplus \cdots \oplus 
    M_t^{n_t},</Math> where <Math>M_i</Math> is indecomposable, then
    the list <Math>\{M_1,M_2,\ldots,M_t\}</Math> is returned. At
-   present, this function only work for finite dimensional (quotients
+   present, this function only works for finite dimensional (quotients
    of a) path algebra over a finite field. 
    </Returns>
 </ManSection>
@@ -785,14 +785,14 @@ gap> inc := DirectSumInclusions(N2);
    <Description> 
     Arguments: <Arg>M</Arg> -- a path algebra module (<C>PathAlgebraMatModule</C>).
    <Br /></Description>
-   <Returns>a list of the matrices that defines the
+   <Returns>a list of the matrices that define the
      representation <Arg>M</Arg> as a right module of the acting path
      algebra.
    </Returns>
    <Description> 
-     The list of matrices that are returned are not the same identical
+     The list of matrices that are returned are not identical
      to the matrices entered to define the representation if there is
-     zero vector space in at least one vertex. Then zero matrices of
+     a zero vector space in at least one vertex. Then zero matrices of
      the appropriate size are returned.
    </Description>
 </ManSection>
@@ -898,8 +898,8 @@ gap> inc := DirectSumInclusions(N2);
    <Br /></Description>
    <Returns>the socle of the module <Arg>M</Arg>.</Returns>
    <Description>
-    This operation only return the representation given by the socle
-    of the module <Arg>M</Arg>.  The inclusion the socle
+    This operation only returns the representation given by the socle
+    of the module <Arg>M</Arg>.  The inclusion of the socle
     of <Arg>M</Arg> into <Arg>M</Arg> can be computed using
     <Ref Oper="SocleOfModuleInclusion"/>.
    </Description>
@@ -935,7 +935,7 @@ gap> inc := DirectSumInclusions(N2);
    <Description>The function checks if <Arg>list</Arg> is non-empty
      and if <Math><Arg>f</Arg>\colon M\to X</Math>
      and <Math><Arg>g</Arg>\colon N\to X</Math> or all the
-     homomorphism in <Arg>list</Arg> have the same range and if they
+     homomorphisms in <Arg>list</Arg> have the same range and if they
      all are inclusions. If the function is given two
      arguments <Arg>f</Arg> and <Arg>g</Arg>, then it
      returns <Math>[h,f',g']</Math>, where <Math>h\colon M + N\to
@@ -989,7 +989,7 @@ Here we collect the predefined representations/modules over a finite
       algebra.
     <Br /></Description>
     <Returns>a list of bases for all the indecomposable projective
-    representations over <Arg>A</Arg>. The basis for each indecomposable projective is given a list of elements in nontips in <Arg>A</Arg>. 
+    representations over <Arg>A</Arg>. The basis for each indecomposable projective is given as a list of elements in nontips in <Arg>A</Arg>. 
     </Returns>
     <Description>
       The function checks if the algebra <Arg>A</Arg> is a
@@ -1025,7 +1025,7 @@ Here we collect the predefined representations/modules over a finite
     element in <Arg>vA</Arg> for a vertex <Arg>v</Arg>.
    <Br /></Description>
    <Returns>the corresponding element in the indecomposable projective
-   representation assosicated with the vertex <Arg>v</Arg>.</Returns>
+   representation associated with the vertex <Arg>v</Arg>.</Returns>
 </ManSection>
   
   <ManSection>
@@ -1125,7 +1125,7 @@ Here we collect the predefined representations/modules over a finite
     <Br />
 (second version) <Arg>f</Arg> -- a path algebra module homomorphism,
 (optional <Arg>n</Arg> -- an integer.<Br />
-(third version) <Arg>M</Arg> -- a path algebra modules, (optional) <Arg>n</Arg> -- an integer.
+(third version) <Arg>M</Arg> -- a path algebra module, (optional) <Arg>n</Arg> -- an integer.
     <Br />
    </Description>
    <Returns>(first and third version) the dual of the transpose of <Arg>M</Arg> when
@@ -1211,7 +1211,7 @@ Here we collect the predefined representations/modules over a finite
    <Returns>Given an algebra homomorphism  <M>f \colon A
    \hookrightarrow B</M> and a homomorphism of modules  <Arg>h</Arg>
    from <M>M</M> to <M>N</M> over <M>B</M>,
-   this function returns  the induced homomorphism induced by
+   this function returns  the homomorphism induced by
    <Arg>h</Arg>  as a homomorphism over  <M>A</M>. 
    </Returns>
 </ManSection>
@@ -1295,7 +1295,7 @@ Here we collect the predefined representations/modules over a finite
 In general, if <Math>R</Math> is a ring and <Math>e</Math> is an
 idempotent of <Math>R</Math>, then <Math>eR</Math> is a projective
 module of <Math>R</Math>.  Then we can form a direct sum of these
-projective modules together to form larger projective module.
+projective modules together to form a larger projective module.
 
 One can construct more general modules by providing a <Arg>vertex
 projective presentation</Arg>.  In this case, <Math>M</Math> is the
@@ -1331,7 +1331,7 @@ in <Math>R</Math>.
      modules (see the main GAP-manual concerning "representations of algebras") and all
      operations for algebra modules are applicable to right
      projective modules.  In particular, one can construct submodules
-     using GAP-command "SubAlgebraModule".
+     using the GAP-command "SubAlgebraModule".
    </Description>
 </ManSection>
 Here we create the right projective module <Math>P = vA \oplus vA
@@ -1354,13 +1354,13 @@ gap> Dimension(P);
 <ManSection>
    <Func Name="CompletelyReduceGroebnerBasisForModule" Arg="GB" Comm="for a right Groebner basis of a module"/>
 	 <Description> 
-    Arguments: <Arg>GB</Arg> -- an right Groebner basis for a (submodule of a) vertex projective module over a path algebra. 
+    Arguments: <Arg>GB</Arg> -- a right Groebner basis for a (submodule of a) vertex projective module over a path algebra. 
    <Br /></Description>
    <Returns>a completely reduced right Groebner basis from the entered Groebner basis <Arg>GB</Arg>.</Returns>
    <Description>
      This function takes as input an right Groebner basis for a vertex
-     projective module or a submodule thereof, an constructs
-     completely reduced right Groebner from it.
+     projective module or a submodule thereof, and constructs
+     a completely reduced right Groebner basis from it.
    </Description>
 </ManSection>
 
@@ -1404,7 +1404,7 @@ gap> Dimension(P);
   <Br /></Description>
   <Returns>the coefficient of the leading term/tip of a <C>PathAlgebraVector</C>.</Returns>
   <Description>
-    The tip of the element <Arg>x</Arg> can by found by applying the 
+    The tip of the element <Arg>x</Arg> can be found by applying the 
     command <Ref Oper="LeadingTerm (of PathAlgebraVector)"/>. 
   </Description>
 </ManSection>
@@ -1416,7 +1416,7 @@ gap> Dimension(P);
    <Br /></Description>
    <Returns><C>v[pos]</C>, where <C>pos</C> is the coordinate for the tip 
    of the vector, whenever <Arg>v</Arg> is non-zero. That is, it returns the coordinate
-   of the vector <Arg>v</Arg> where the tip occors. It returns zero otherwise.</Returns>
+   of the vector <Arg>v</Arg> where the tip occurs. It returns zero otherwise.</Returns>
 </ManSection>
 
 <ManSection>
@@ -1437,7 +1437,7 @@ gap> Dimension(P);
   <Description>
     The tip of the element <Arg>x</Arg> is computed using the
     following order: the tip is computed for each coordinate, if the
-    largest of these occur as a tip of several coordinates, then the
+    largest of these occurs as a tip of several coordinates, then the
     coordinate with the smallest index from 1 to the length of vector
     is chosen. The position of the tip was computed when the
     <C>PathAlgebraVector</C> was created.
@@ -1560,10 +1560,10 @@ Basis( <9-dimensional right-module over <GF(11)[<quiver with
      This function is typically used when constructing elements of a module 
      constructed by the command <C>RightProjectiveModule</C>. If <C>P</C> is 
      constructed as say, <C>P := RightProjectiveModule(KQ, [KQ.v1, KQ.v1, KQ.v2])</C>, 
-     then <C>ExtRepOfObj(p)</C>, where <C>p</C> is an element if <C>P</C> is
+     then <C>ExtRepOfObj(p)</C>, where <C>p</C> is an element of <C>P</C> is
      a <C>PathAlgebraVector</C>. The tip is computed using the following 
      ordering: the tip is computed for each coordinate, if the largest of 
-     these occur as a tip of several coordinates, then the coordinate with 
+     these occurs as a tip of several coordinates, then the coordinate with 
      the smallest index from 1 to the length of vector is chosen.
    </Description>
 </ManSection>
@@ -1574,9 +1574,9 @@ Basis( <9-dimensional right-module over <GF(11)[<quiver with
     Arguments: <Arg>M</Arg> -- a finite dimensional module over a (quotient of a) path algebra.
    <Br /></Description>
    <Returns>a projective presentation of the entered module
-   <Arg>M</Arg> over a (qoutient of a) path algebra
+   <Arg>M</Arg> over a (quotient of a) path algebra
    <Math>A</Math>. The projective presentation, or resolution is over
-   the path algebra form which <Math>A</Math> was constructed.
+   the path algebra from which <Math>A</Math> was constructed.
    </Returns>
    <Description>
      This function takes as input a PathAlgebraMatModule and
@@ -1584,11 +1584,11 @@ Basis( <9-dimensional right-module over <GF(11)[<quiver with
      algebra over which it is defined, i.e. a projective resolution of
      length 1. It returns a list of five elements: (1) a projective
      module <Math>P</Math> over the path algebra, which modulo the
-     relations induced the projective cover of <Arg>M</Arg>, (2) a
+     relations induces the projective cover of <Arg>M</Arg>, (2) a
      submodule <Math>U</Math> of <Math>P</Math> such that
      <Math>P/U</Math> is isomorphic to <Arg>M</Arg>, (3) module
      generators of <Math>P</Math>, (4) module generators for
-     <Math>U</Math> which forms a completely reduced right Groebner
+     <Math>U</Math> which form a completely reduced right Groebner
      basis for <Math>U</Math>, and (5) a matrix with entries in the
      path algebra which gives the map from <Math>U</Math> to
      <Math>P</Math>, if <Math>U</Math> were considered a direct sum of
@@ -1634,7 +1634,7 @@ Basis( <9-dimensional right-module over <GF(11)[<quiver with
    <Description> 
    Arguments: <Arg>M</Arg> -- a <C>PathAlgebraModule</C>.
    <Br /></Description>
-   <Returns>a set of right uniform generators of the mdoule <Arg>M</Arg>.  If  
+   <Returns>a set of right uniform generators of the module <Arg>M</Arg>.  If  
    <Arg>M</Arg> is the zero module, then it returns an empty list. 
    </Returns>
 </ManSection>

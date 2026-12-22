@@ -54,7 +54,7 @@ a
 
 The next step is to create the path algebra <Math>kQ</Math> from
 <Math>Q</Math>, where <Math>k</Math> is the rational numbers (in
-general, one can chose any field implemented in
+general, one can choose any field implemented in
 <Package>GAP</Package>).
 
 <Example> <![CDATA[

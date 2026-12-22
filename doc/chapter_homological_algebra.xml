@@ -120,7 +120,7 @@ gap> N := RightModuleOverPathAlgebra(A,mat);;]]>
    <Description>
     The function checks if the arguments <Arg>M</Arg> and <Arg>N</Arg>
     are modules of the same algebra, and returns an error message
-    otherwise. It <Math>\Ext^1(M,N)</Math> is zero, an empty list is
+    otherwise. If <Math>\Ext^1(M,N)</Math> is zero, an empty list is
     returned.
    </Description>
 </ManSection>
@@ -240,7 +240,7 @@ gap> N := RightModuleOverPathAlgebra(A,mat);;]]>
      Arguments: <Arg>M</Arg> - a PathAlgebraMatModule.<Br />
    </Description>
    <Returns> true if the module <Arg>M</Arg> has been checked to be a
-   cotilting mdoule, otherwise it returns an error message.
+   cotilting module, otherwise it returns an error message.
    </Returns>
 </ManSection>
 
@@ -263,7 +263,7 @@ gap> N := RightModuleOverPathAlgebra(A,mat);;]]>
     Arguments: <Arg>M</Arg> -- a path algebra module (<C>PathAlgebraMatModule</C>), <Arg>n</Arg> --  a positive integer.
    <Br /></Description>
    <Returns><C>i</C>, where <C>i</C> is the smallest positive integer
-     less or equal <C>n</C> such that the representation <Arg>M</Arg> is isomorphic
+     less than or equal to <C>n</C> such that the representation <Arg>M</Arg> is isomorphic
      to the <C>i</C>-th syzygy of <Arg>M</Arg>, and false otherwise.
    </Returns>
 </ManSection>
@@ -274,7 +274,7 @@ gap> N := RightModuleOverPathAlgebra(A,mat);;]]>
      Arguments: <Arg>M</Arg> - a PathAlgebraMatModule.<Br />
    </Description>
    <Returns> true if the module <Arg>M</Arg> has been checked to be a
-   tilting mdoule, otherwise it returns an error message.
+   tilting module, otherwise it returns an error message.
    </Returns>
 </ManSection>
 
@@ -488,11 +488,11 @@ gap> LiftingMorphismFromProjective(f,p);
    cokernels of the morphisms <Arg>f</Arg> and <Arg>g</Arg>,
    respectively, whenever <M>f\colon A\to B</M>, <M>\beta\colon B\to
    B'</M>, <M>\alpha\colon A\to A'</M> and <M>g\colon A'\to B'</M>
-   forms a commutative diagram.</Returns>
+   form a commutative diagram.</Returns>
    <Description>
     It is checked
     if <Arg>f</Arg>, <Arg>g</Arg>, <Arg>alpha</Arg>, <Arg>beta</Arg>
-    forms a commutative diagram, that is, if <Math>f \beta - \alpha g
+    form a commutative diagram, that is, if <Math>f \beta - \alpha g
     = 0</Math>.
    </Description>
 </ManSection>
@@ -554,7 +554,7 @@ true ]]>
    <Returns>the <Arg>n</Arg>-th syzygy of <Arg>M</Arg>.
    </Returns>
    <Description>
-This functions computes a projective resolution of <Arg>M</Arg> and
+This function computes a projective resolution of <Arg>M</Arg> and
 finds the <Arg>n</Arg>-th syzygy of the module
 <Arg>M</Arg>. 
 </Description>
@@ -567,7 +567,7 @@ finds the <Arg>n</Arg>-th syzygy of the module
    PathAlgebraMatModule"/>
    <Description> 
     Arguments: <Arg>M</Arg> -- a PathAlgebraMatModule.<Br /></Description>
-   <Returns>the number complements of an almost complete
+   <Returns>the number of complements of an almost complete
    tilting/cotilting module  <Arg>M</Arg>, assuming that  <Arg>M</Arg>
    is an almost complete tilting module. 
    </Returns>
@@ -634,7 +634,7 @@ finds the <Arg>n</Arg>-th syzygy of the module
    <Oper Name="ProjectiveResolutionOfSimpleModuleOverEndo"
 	 Arg="modulelist, t, length" Comm=""/>
    <Description>
-     Arguments: <Arg>modulelist</Arg> - a list of module, <Arg>t</Arg>
+     Arguments: <Arg>modulelist</Arg> - a list of modules, <Arg>t</Arg>
      - an index of the list of modules, <Arg>length</Arg> - length of
      the resolution.<Br />
    </Description>
@@ -647,7 +647,7 @@ finds the <Arg>n</Arg>-th syzygy of the module
    to the <A>length</A>-syzygy are always returned.  If the projective
    dimension is less or equal to <A>length</A>, the projective
    dimension is returned.  Otherwise, it returns that the
-   projective dimension is bigger that <A>length</A>.  The output has
+   projective dimension is bigger than <A>length</A>.  The output has
    the format <C>[ info on projective dimension, syzygies ]</C>. 
    </Returns>
 </ManSection>
@@ -774,7 +774,7 @@ gap> U := Range(pushout[1]);
      Arguments: <Arg>M</Arg>, <Arg>n</Arg> - a PathAlgebraMatModule,
      an integer.<Br />
    </Description>
-   <Returns>true if  <Arg>M</Arg> is a <Arg>n</Arg>-rigid
+   <Returns>true if  <Arg>M</Arg> is an <Arg>n</Arg>-rigid
    module. Otherwise it returns false.</Returns>
 </ManSection>
 

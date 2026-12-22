@@ -175,8 +175,8 @@ The module has projective dimension 4.
 dimension.  Using modules over $kQ$ when $A = kQ/I$.  
 \end{itemize} 
 
-The command \texttt{InjDimensionOfModule} and
-\texttt{ProjDimensionOfModule} takes two arguments, one module and one
+The commands \texttt{InjDimensionOfModule} and
+\texttt{ProjDimensionOfModule} take two arguments, one module and one
 non-negative integer:
 \end{frame}
 
@@ -295,7 +295,7 @@ $M$ and $N$, and returns a list of three elements:
 \begin{enumerate}[\rm(1)]
 \item the inclusion $\Omega^1_\Lambda(M)\to P_0$, 
 \item a basis $\mathcal{B}$ over the ground field $k$ of
-  $\Ext^1_\Lambda(M,N)$ as homomorhisms from $\Omega^1_\Lambda(M)\to
+  $\Ext^1_\Lambda(M,N)$ as homomorphisms from $\Omega^1_\Lambda(M)\to
   N$, and 
 \item a function $\varphi\colon \Hom_\Lambda(\Omega^1_\Lambda(M),N)
   \to k^{|\mathcal{B}|}$, which computes the coordinates of any
@@ -467,11 +467,11 @@ split sequence ending in $C$ and starting in $A$.
 \item Done.
 \end{enumerate}
 In special cases, other algorithms exist, but this is the only
-implemented in QPA. 
+one implemented in QPA. 
 \end{frame}
 
 \begin{frame}[fragile]{AR-theory}
-The correspondence between the end terms are given by $D\Tr$ and $\Tr
+The correspondence between the end terms is given by $D\Tr$ and $\Tr
 D$. 
 \begin{verbatim}
 gap> A := NakayamaAlgebra(GF(3), [3,2,1]);;      
@@ -521,9 +521,9 @@ Given an almost split sequence:
 \begin{frame}[fragile]{AR-theory}
 The AR-quiver:
 \begin{itemize}
-\item Each vertex correspond to an indecomposable module. 
-\item Each arrow correspond to an irreducible homomorphism. 
-\item Each arrow has an valuation $(a,b)$ of pairs of positive
+\item Each vertex corresponds to an indecomposable module. 
+\item Each arrow corresponds to an irreducible homomorphism. 
+\item Each arrow has a valuation $(a,b)$ of pairs of positive
   integers.  
 \end{itemize}
 \end{frame}
@@ -589,7 +589,7 @@ From the above calculations we get that the AR-quiver is
 & P2\ar[ur]\ar[dr]\ar@{..}[rr] && I2\ar[dr] & \\
 S[3]\ar[ur]\ar@{..}[rr] && S[2]\ar[ur]\ar@{..}[rr] && S[1] 
 }\]
-where a dotted line means that modules in this mesh forms an almost
+where a dotted line means that modules in this mesh form an almost
 split sequence. 
 \end{frame}
 

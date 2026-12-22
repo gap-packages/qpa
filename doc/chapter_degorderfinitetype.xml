@@ -6,7 +6,7 @@
 
 This is an implementation of several tools for computing degeneration order
 for modules over algebras of finite type. It can be treated as a "subpackage" of QPA
-and used separately since  the functions do not use any of QPA routines so far.<Br />
+and used separately since  the functions do not use any of the QPA routines so far.<Br />
 
 This subpackage has a little bit different philosophy than QPA in general. Namely, the "starting point"
 is not an algebra A defined by a Gabriel quiver with relations but an Auslander-Reiten (A-R) quiver
@@ -18,7 +18,7 @@ An arbitrary module M is identified by its multiplicity vector (the sequence of 
 of all the indecomposables appearing in a direct sum decomposition of M).  <Br />
 
 Here we always assume that A is an algebra of 
-finite representation type. Note that in this case deg-order coincide with Hom-order, and this fact is 
+finite representation type. Note that in this case deg-order coincides with Hom-order, and this fact is 
 used in the algorithms of this subpackage.
 The main goal of this subpackage is to give tools for testing a deg-order relation between two A-modules and
 determining (direct) deg-order predecessors and successors  (see <Ref Sect="bdef"/> for basic definitions from this theory).
@@ -43,7 +43,7 @@ of M in a variety <Math>mod_A(d)</Math> of A-modules of dimension vector d. If i
 A-modules of dimension vector d.<Br /><Br />
 
 (2) If A is an algebra of finite representation type, <Math>&lt;=</Math> coincides with
-so-called Hom-order <Math>&lt;=_{Hom}</Math>, defined as follows: <Math>M &lt;=_{Hom} N</Math> iff
+the so-called Hom-order <Math>&lt;=_{Hom}</Math>, defined as follows: <Math>M &lt;=_{Hom} N</Math> iff
 <Math>[X,M] &lt;= [X,N]</Math> for all indecomposable A-modules X, where by <Math>[Y,Z]</Math> we denote 
 always the dimension of a Hom-space between Y and Z.<P/>
 
@@ -120,7 +120,7 @@ gap> a := ARQuiverNumerical(12, 4, [ [0],[1,0],[1,0],[1,0],[2,3,4,1],[5,2],[5,3]
 <ARQuiverNumerical with 12 indecomposables and 4 projectives>
  ]]>
 </Example>
-The same A-R quiver (with possibly little bit different enumeration of indecomposables) can be obtained by invoking:
+The same A-R quiver (with possibly a little bit different enumeration of indecomposables) can be obtained by invoking:
   <Example><![CDATA[ 
 gap> b := ARQuiverNumerical(12, 4, ["orbits", [ [2], [2,[1,0]], [2,[1,0]], [2,[1,0]] ] ]);
 <ARQuiverNumerical with 12 indecomposables and 4 projectives>
@@ -133,7 +133,7 @@ gap> a := ARQuiverNumerical("D4 subspace");
  ]]>
 </Example>
 since this is one of the predefined A-R quivers. <Br />
-Another example of predefined A-R quiver: for an algebra from Bongartz-Gabriel list of maximal finite type algebras with 
+Another example of predefined A-R quiver: for an algebra from the Bongartz-Gabriel list of maximal finite type algebras with 
 two simple modules. This is an algebra with number 5 on this list.
 <Example><![CDATA[ 
 gap> a := ARQuiverNumerical("BG", 5);
@@ -207,7 +207,7 @@ gap> DimensionVector(a, [0,1,0,0,0,0,2,0,0,0,0,0]);
   <Oper Name="DimHom" Arg="AR, M, N" />
   <Description>
     Arguments: <Arg>AR</Arg> - an object from the category <Ref Filt="IsARQuiverNumerical"/>;<Br />
-    <Arg>M</Arg> - a number of  indecomposable module in <Arg>AR</Arg> or a multiplicity vector;<Br />
+    <Arg>M</Arg> - a number of  an indecomposable module in <Arg>AR</Arg> or a multiplicity vector;<Br />
     <Arg>N</Arg> - a number of  indecomposable module in <Arg>AR</Arg> or a multiplicity vector (cf. <Ref Sect="introDO"/>).<Br />
   </Description>
   <Returns>
@@ -221,7 +221,7 @@ gap> DimensionVector(a, [0,1,0,0,0,0,2,0,0,0,0,0]);
   <Oper Name="DimEnd" Arg="AR, M" />
   <Description>
     Arguments: <Arg>AR</Arg> - an object from the category <Ref Filt="IsARQuiverNumerical"/>;<Br />
-    <Arg>M</Arg> - a number of  indecomposable module in <Arg>AR</Arg> or a multiplicity vector (cf. <Ref Sect="introDO"/>).<Br />
+    <Arg>M</Arg> - a number of  an indecomposable module in <Arg>AR</Arg> or a multiplicity vector (cf. <Ref Sect="introDO"/>).<Br />
   </Description>
   <Returns>
     the dimension of the endomorphism algebra
@@ -278,7 +278,7 @@ gap> DimensionVector(a, [0,1,0,0,0,0,2,0,0,0,0,0]);
   <Description>
   NOTE: Function checks if it makes sense, i.e. if <Arg>M</Arg> and <Arg>N</Arg> are in the same 
  variety ( = dimension vectors coincide). If not, it returns false
- and additionally prints warning. 
+ and additionally prints a warning. 
   </Description>
 </ManSection>
 
@@ -349,7 +349,7 @@ false
 <Section Label="opers">
 <Heading>Operations returning families of modules</Heading>
 
-The functions from this section use quite advanced algorithms on (potentially) 
+The functions from this section use quite advanced algorithms on a (potentially) 
 big amount of data, so their runtimes can be long for "big" A-R quivers!
 
 <ManSection>
