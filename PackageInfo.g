@@ -14,7 +14,7 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := true,
     Email         := "green@math.vt.edu",
-    WWWHome       := "http://www.math.vt.edu/people/green",
+    WWWHome       := "https://math.vt.edu/people/Retired-Faculty/green-edward.html",
     PostalAddress := Concatenation( [
 		       "Department of Mathematics\n",
 		       "Virginia Polytechnic Institute and State  University\n",
