@@ -5,7 +5,7 @@ What is implemented so far for working with the bounded derived
 category <Math>\mathcal{D}^{b}( \modc A )</Math>. We use the
 isomorphism <Math>\mathcal{D}^{b}( \modc A ) \cong
 \mathcal{K}^{-,b}(\proj A)</Math>, and will hence need a way to
-describe complexes where all objectives are projective (or, dually,
+describe complexes where all objects are projective (or, dually,
 injective).
 
 <Section>
@@ -119,7 +119,7 @@ A projective complex <Math>P</Math> is displayed/printed such that
 each indecomposable projective module occurring in the complex is
 displayed as <Math>Pi</Math> for the corresponding vertex
 <Math>i</Math> in the quiver of the algebra for the acting path
-algebra. The index <Math>i</Math> is given by the ording of the
+algebra. The index <Math>i</Math> is given by the ordering of the
 vertices in the quiver. A similar scheme is followed when
 displaying/printing an injective complex. 
 
@@ -220,9 +220,9 @@ gap> C;
   <Oper Name="StarOfMapBetweenIndecProjectives" Arg="f, i, list_j" />
   <Oper Name="StarOfMapBetweenDecompProjectives" Arg="f, list_i, list_j" />
   <Description>
-    Arguments: <Arg>f</Arg> -- a map between to projective modules
+    Arguments: <Arg>f</Arg> -- a map between two projective modules
     <Math>P = \bigoplus P_i</Math> and <Math>Q = \bigoplus Q_j</Math>,
-    each of which were constructed as direct sums of indecomposable
+    each of which was constructed as direct sums of indecomposable
     projective modules; <Arg>list_i</Arg> -- describes the summands of
     <Math>P</Math>; <Arg>list_j</Arg> -- describes the summands of
     <Math>Q</Math>.  If <Math>P = P_1 \oplus P_3 \oplus P_3</Math>

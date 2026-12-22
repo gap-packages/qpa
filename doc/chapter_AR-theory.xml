@@ -77,10 +77,10 @@ Auslander-Reiten theory in QPA.<P/>
    PathAlgebraMatModule and a positive integer"/>
    <Description> 
     Arguments: <Arg>M</Arg> -- a path algebra module
-    (<C>PathAlgebraMatModule</C>), <Arg>n</Arg> -- be a positive integer.
+    (<C>PathAlgebraMatModule</C>), <Arg>n</Arg> -- a positive integer.
    <Br /></Description>
    <Returns><C>i</C>, where <C>i</C> is the smallest positive integer
-     less or equal <C>n</C> such that the representation <Arg>M</Arg> is isomorphic
+     less than or equal to <C>n</C> such that the representation <Arg>M</Arg> is isomorphic
      to the <M>\tau^i(M)</M>, and false otherwise.
    </Returns>
 </ManSection>
@@ -104,8 +104,8 @@ Auslander-Reiten theory in QPA.<P/>
     the valuations of the irreducible morphism from indecomposable 
     module number <C>i</C> in layer <C>m+1</C> to indecomposable module
     number <C>j</C> in layer <C>m</C> for the values of <C>i</C> and 
-    <C>j</C> there is an irreducible morphism. Whenever <C>false</C> 
-    occur in the output, it means that this valuation has not been 
+    <C>j</C> for which there is an irreducible morphism. Whenever <C>false</C> 
+    occurs in the output, it means that this valuation has not been 
     computed. 
 
     The function assumes that the module <Arg>M</Arg> is indecomposable 

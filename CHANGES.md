@@ -100,7 +100,7 @@ Bugs for isolated vertices fixed in:
 
 
 Miscellaneous
-Added computation of a basis of a algebra of an acyclic quiver
+Added computation of a basis of an algebra of an acyclic quiver
 Enumerator test added for quivers
 Fixed typos in CHANGES, documentation, headers of functions
 Updated documentation for
@@ -181,7 +181,7 @@ Update create-release.sh
 Added functions in this release:
 
 DecomposeModuleViaCharPoly (experimental)
-DecomposeModuleViaTop (experimentral)
+DecomposeModuleViaTop (experimental)
 DTr, TrD on homomorphisms
 FrobeniusForm
 FrobeniusLinearFunctional
@@ -521,7 +521,7 @@ None
 Discontinued functions:
 
 AsLeftModuleModuleGeneralMappingByImages (remove implementation
-     of this function as it was conflicting the test  alghom.tst
+     of this function as it was conflicting with the test  alghom.tst
      and it was not in use in QPA).
 
 Miscellaneous
@@ -1076,7 +1076,7 @@ Miscellaneous
 Updated the gi-files in the gap-directory by adding headers and
 comments in the code.
 
-Started to add the examples from the documentation in to separate
+Started to add the examples from the documentation into separate
 files in the examples/ directory.
 
 Deleted the old example files, comp-examples.txt and examples.txt.
@@ -1098,7 +1098,7 @@ packed distribution. However you can find it on the homepage:
 We are planning to move from GAP 4.4 to GAP 4.6. The reason for doing
 this is that this opens new possibilities. For instance, it would then
 be easier to add functions like ComplexityOfModule, etc. So we advise
-to install GAP 4.6.
+you to install GAP 4.6.
 
 ## 1.10 (2013-01-22)
 
@@ -1139,7 +1139,7 @@ Discontinued functions:
 Deleting the function Square as it was in conflict with GAP 4.5.?.
 
 Miscellaneous
-Deleted files and changed names on some of files in the repository.
+Deleted files and changed names of some of the files in the repository.
 Updated the gi-files in the gap-directory by adding headers and
 comments in the code.
 
@@ -1150,7 +1150,7 @@ repository. Look at the web page
 
         www.math.ntnu.no/~oyvinso/QPA/
 
-for further information how to use this repository.
+for further information on how to use this repository.
 
 ## 1.09 (2012-10-19)
 

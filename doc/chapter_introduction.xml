@@ -7,7 +7,7 @@ tools in basic research in mathematics (algebra). It seeks to furnish
 users within and outside the area of representation theory of finite
 dimensional algebras with a computational software package that will
 help in exploring a problem and testing conjectures. As with all
-software development, new ideas and question will arise. The ability
+software development, new ideas and questions will arise. The ability
 to study and compute examples will help in proving or disproving
 well-established questions/conjectures.  Furthermore, it will enable
 us to consider new examples which were not accessible by hand or other
@@ -43,7 +43,7 @@ to follow the QPA development. Follow the instructions on
 <List>
 <Item><URL>https://folk.ntnu.no/oyvinso/QPA/</URL></Item>
 </List>
-to install QPA by cloning the the git repository. 
+to install QPA by cloning the git repository. 
 
 </Section>
 </Chapter>

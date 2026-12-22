@@ -63,7 +63,7 @@ Before asking us to merge your code please ensure that:
 * there should be no whitespace after an opening bracket or before a
   closing bracket
 * there should be exactly one space after a comma `,` except if it is
-  at the end of line
+  at the end of a line
 * there should not be adjacent empty lines
 * there should not be variables which are declared but not used
 * everything declared in the file `lib/blah.gd` should be documented
@@ -78,7 +78,7 @@ Before asking us to merge your code please ensure that:
   went wrong");`
 * functions and variables which will be unbound after they are read
  must have an underscore '_' at the start.
-* non-user operations must start QPA_
+* non-user operations must start with QPA_
 * other non-user functions, variables etc should be stored inside the
  QPA global record (so that they do not pollute GAP with lots of
  internal names of functions). Remember that record look up can be

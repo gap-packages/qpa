@@ -39,9 +39,9 @@ matrices with 2 along the diagonal.
     Arguments: <Arg>B</Arg> -- a unit form.<Br />
   </Description>
   <Returns>
-    true is the unitform <Arg>B</Arg> is weakly non-negative, otherwise false. 
+    true if the unitform <Arg>B</Arg> is weakly non-negative, otherwise false. 
   </Returns>
-  <Description>The unit form <Arg>B</Arg> is weakly non-negative is
+  <Description>The unit form <Arg>B</Arg> is weakly non-negative if
   <M>B(x,y) \geq 0</M> for all <M>x\neq 0</M> in <M>\mathbb{Z}^n</M>, where
   <M>n</M> is the dimension of the square matrix associated to
   <Arg>B</Arg>.
@@ -54,7 +54,7 @@ matrices with 2 along the diagonal.
     Arguments: <Arg>B</Arg> -- a unit form.<Br />
   </Description>
   <Returns>
-    true is the unitform <Arg>B</Arg> is weakly positive, otherwise false. 
+    true if the unitform <Arg>B</Arg> is weakly positive, otherwise false. 
   </Returns>
   <Description>The unit form <Arg>B</Arg> is weakly positive if
   <M>B(x,y) > 0</M> for all <M>x\neq 0</M> in <M>\mathbb{Z}^n</M>,
@@ -117,7 +117,7 @@ matrices with 2 along the diagonal.
   <Description>This function returns the Tits unitform associated to a
   finite dimensional quotient of a path algebra by an admissible ideal
   or path algebra, given that the underlying quiver has no loops or
-  minimal relations that starts and ends in the same vertex. That is,
+  minimal relations that start and end in the same vertex. That is,
   then it returns a symmetric matrix <M>B</M> such that for <M>x =
   (x_1,...,x_n) (1/2)*(x_1,...,x_n)B(x_1,...,x_n)^T = \sum_{i=1}^n
   x_i^2 - \sum_{i,j} \dim_k \Ext^1(S_i,S_j)x_ix_j + \sum_{i,j} \dim_k
@@ -188,7 +188,7 @@ matrices with 2 along the diagonal.
 <Ref Filt="IsCombinatorialMap"/>.</Returns>
 
 <Description>
-    The size of the underlying set given by <Arg>size</Arg> is given a positive integer, the ordering and the pairing are given by two permutations <Arg>ordering</Arg> and <Arg>paring</Arg> of a set of <Arg>size</Arg> elements ({1, 2,..., <Arg>size</Arg>}) and the marked half-edges are given as a list of integers in {1, 2,..., <Arg>size</Arg>}.
+    The size of the underlying set given by <Arg>size</Arg> is given by a positive integer, the ordering and the pairing are given by two permutations <Arg>ordering</Arg> and <Arg>paring</Arg> of a set of <Arg>size</Arg> elements ({1, 2,..., <Arg>size</Arg>}) and the marked half-edges are given as a list of integers in {1, 2,..., <Arg>size</Arg>}.
 </Description>
 
 </ManSection>
@@ -442,7 +442,7 @@ joining <Arg>boundary1</Arg> and <Arg>boundary2</Arg></Returns>
 
 <Returns> a list of pairs [a_i,b_i] where a_i and b_i are lists of
 half-edges of the combinatorial map <Arg>map</Arg> forming a closed
-curve such that the a_i and b_i form a simplectic basis of the first
+curve such that the a_i and b_i form a symplectic basis of the first
 homology group of the surface represented by <Arg>map</Arg> for the
 intersection form. </Returns>
 

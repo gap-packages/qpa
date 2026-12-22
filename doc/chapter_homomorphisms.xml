@@ -5,7 +5,7 @@ This chapter describes the categories, representations, attributes,
 and operations on homomorphisms between representations of
 quivers.<P/>
 
-Given two homorphisms <Math>f\colon L\to M</Math> and <Math>g\colon
+Given two homomorphisms <Math>f\colon L\to M</Math> and <Math>g\colon
   M\to N</Math>, then the composition is written <Math>f*g</Math>. The
   elements in the modules or the representations of a quiver are row
   vectors. Therefore the homomorphisms between two modules are acting
@@ -34,7 +34,7 @@ gap> N := RightModuleOverPathAlgebra(A,mat);; ]]>
      Arguments: <Arg>f</Arg> - any object in GAP.<Br />
    </Description>
    <Returns> true or false depending on if <Arg>f</Arg> belongs to the
-     categories <Code>IsPathAlgebraModuleHomomorphism</Code>.
+     category <Code>IsPathAlgebraModuleHomomorphism</Code>.
    </Returns>
    <Description>
      This defines the category
@@ -78,7 +78,7 @@ gap> N := RightModuleOverPathAlgebra(A,mat);; ]]>
      appropriate commutativity conditions with the matrices in the
      modules given by <Arg>M</Arg> and <Arg>N</Arg>. The source (or
      domain) and the range (or codomain) of the homomorphism
-     constructed can by obtained again by <Ref Oper="Range"/> and by
+     constructed can be obtained again by <Ref Oper="Range"/> and by
      <Ref Oper="Source"/>, respectively.
    </Description>
 </ManSection>
@@ -455,7 +455,7 @@ true ]]>
     Arguments: <Arg>f</Arg> -- a homomorphism between two path algebra modules (<C>PathAlgebraMatModule</C>).
    <Br /></Description>
    <Returns>the algebra over which the range and the source of the
-   homomorphism <Arg>f</Arg> is defined.</Returns>
+   homomorphism <Arg>f</Arg> are defined.</Returns>
 </ManSection>
 
 <ManSection>
@@ -465,7 +465,7 @@ true ]]>
      modules, <Arg>elem</Arg> - an element in the range of <Arg>f</Arg>.<Br />
    </Description>
    <Returns>a preimage of the element <Arg>elem</Arg> in the range (or
-   codomain) the homomorphism <Arg>f</Arg> if a preimage exists,
+   codomain) of the homomorphism <Arg>f</Arg> if a preimage exists,
    otherwise it returns <C>fail</C>.</Returns>
    <Description>
      The function checks if <Arg>elem</Arg> is an element in the
@@ -479,7 +479,7 @@ true ]]>
    <Description>
      Arguments: <Arg>f</Arg> - a homomorphism between two modules.<Br />
    </Description>
-   <Returns>the range (or codomain) the homomorphism <Arg>f</Arg>.</Returns>
+   <Returns>the range (or codomain) of the homomorphism <Arg>f</Arg>.</Returns>
 </ManSection>
 
 <ManSection>
@@ -499,7 +499,7 @@ true ]]>
    <Description>
      Arguments: <Arg>f</Arg> - a homomorphism between two modules.<Br />
    </Description>
-   <Returns>the source (or domain) the homomorphism <Arg>f</Arg>.</Returns>
+   <Returns>the source (or domain) of the homomorphism <Arg>f</Arg>.</Returns>
 </ManSection>
 
 <ManSection>
@@ -544,7 +544,7 @@ true ]]>
 <ManSection>
    <Oper Name="ADRAlgebraOfAlgebra" Arg="A" Comm=""/>
    <Description>
-     Arguments: <Arg>A</Arg> - an quiver algebra over a field.<Br />
+     Arguments: <Arg>A</Arg> - a quiver algebra over a field.<Br />
    </Description>
    <Returns>Auslander-Dlab-Ringel algebra of the algebra
    <Arg>A</Arg>. 
@@ -565,12 +565,12 @@ true ]]>
      quiver algebra over a finite field.<Br />
    </Description>
    <Returns>Auslander-Dlab-Ringel algebra of the module given as the
-   direct of the list of non-isomorphic modules <Arg>L</Arg>. 
+   direct sum of the list of non-isomorphic modules <Arg>L</Arg>. 
    </Returns>
    <Description>
      Given a list of non-isomorphic modules <Arg>L</Arg> this function 
      constructs the endomorphism algebra of the basic module <M>M</M>
-    which generate the same additive subcategory as the module
+    which generates the same additive subcategory as the module
      <M>\oplus_{i=1}^n U/\textrm{rad}^i(U),</M>
      where <M>U</M> is the direct sum of the modules on the list
      <Arg>L</Arg> and <M>n</M> is the Loewy length of <Arg>U</Arg>. 
@@ -694,7 +694,7 @@ true ]]>
      Suppose <Arg>M</Arg> is a module over a quiver algebra over a
      field <M>K</M>. The function checks if the endomorphism ring of
      <Arg>M</Arg> is K-elementary (not necessary for it to be a quiver
-     algebra, but this is a TODO improvement), and returns error
+     algebra, but this is a TODO improvement), and returns an error
      message otherwise.
    </Description>
 </ManSection>
@@ -717,11 +717,11 @@ true ]]>
    the direct sum of the modules on the list is K-elementary. If so,
    then it finds the path algebra the endomorphism ring of the direct
    sum <M>M</M> of the modules on the list <Arg>L</Arg> is a quotient
-   of, and quotient out the relations that are found. If the argument is only
+   of, and quotients out the relations that are found. If the argument is only
    a list of modules, then the function returns the quiver algebra
    isomorphic to the endomorphism ring of <M>M</M>. If the argument is
    a list of modules and a positive integer, then not all relations
-   might not been found and the function returns a warning if that is
+   might have been found and the function returns a warning if that is
    the case.
 
    This function was first constructed mainly by Daniel Owens and with
@@ -740,7 +740,7 @@ true ]]>
    DimensionVector(M)[i]</C>, where <Arg>i</Arg> runs over all
    vertices where <C>DimensionVector(M)[i]</C> is non-zero.</Returns>
    <Description>
-    The endomorphism is an algebra with one, and one can apply for
+    The endomorphism ring is an algebra with one, and one can apply for
     example <Code>RadicalOfAlgebra</Code> to find the radical of the
     endomorphism ring. 
    </Description>
@@ -763,7 +763,7 @@ true ]]>
    </Description>
    <Returns>the element <Arg>f</Arg> in the endomorphism ring
    <Code>EndOverAlgebra(M)</Code> of <Arg>M</Arg> corresponding to the
-   the homomorphism from <Arg>M</Arg> to <Arg>M</Arg> given by <Arg>f</Arg>.
+   homomorphism from <Arg>M</Arg> to <Arg>M</Arg> given by <Arg>f</Arg>.
    </Returns>
 </ManSection>
 
@@ -773,7 +773,7 @@ true ]]>
      Arguments: <Arg>M</Arg>, <Arg>N</Arg> - two modules.<Br />
    </Description>
    <Returns>a basis for the vector space of homomorphisms from <Arg>M</Arg>
-   to <Arg>N</Arg> which factors through a projective module.</Returns>
+   to <Arg>N</Arg> which factor through a projective module.</Returns>
    <Description>
     The function checks if <Arg>M</Arg> and <Arg>N</Arg> are modules
     over the same algebra, and returns an error message otherwise. 
@@ -937,7 +937,7 @@ gap> Kernel(p);
    </Description>
    <Returns>
      the left minimal version <Arg>f'</Arg> of the
-     homomorphism <Arg>f</Arg> together with the a list <Code>B</Code>
+     homomorphism <Arg>f</Arg> together with a list <Code>B</Code>
      of modules such that the direct sum of the
      modules, <Code>Range(f')</Code> and the modules in the
      list <Code>B</Code> is isomorphic to <Code>Range(f)</Code>.
@@ -981,7 +981,7 @@ gap> Kernel(p);
    </Description>
    <Returns>
      the right minimal version <Arg>f'</Arg> of the
-     homomorphism <Arg>f</Arg> together with the a list <Code>B</Code>
+     homomorphism <Arg>f</Arg> together with a list <Code>B</Code>
      of modules such that the direct sum of the
      modules, <Code>Source(f')</Code> and the modules on the
      list <Code>B</Code> is isomorphic to <Code>Source(f)</Code>.
@@ -1029,7 +1029,7 @@ gap> MinimalLeftApproximation(S,N);
      (<C>PathAlgebraMatModule</C>).<Br />
    </Description>
    <Returns>the reject of the module <Arg>M</Arg> in the module
-   <Arg>N</Arg> as an inclusion homomorhpism from the reject of
+   <Arg>N</Arg> as an inclusion homomorphism from the reject of
    <Arg>M</Arg> into <Arg>N</Arg>.</Returns>
 </ManSection>
 
@@ -1099,7 +1099,7 @@ gap> h := TopOfModuleProjection(N);
      (<C>PathAlgebraMatModule</C>).<Br />
    </Description>
    <Returns>the trace of the module <Arg>M</Arg> in the module
-   <Arg>N</Arg> as an inclusion homomorhpism from the trace of
+   <Arg>N</Arg> as an inclusion homomorphism from the trace of
    <Arg>M</Arg> to <Arg>N</Arg>.</Returns>
 </ManSection>
 
